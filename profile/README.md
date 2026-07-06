@@ -4,9 +4,9 @@
 
 ### Physical AI · Robotics AI · Digital Twin · AI Agent
 
-**From papers to code, from simulation to real robots.**
+**논문에서 코드로, 시뮬레이션에서 실물 로봇으로.**
 
-DR4R is an open robotics AI community exploring how modern AI models can be connected to real-world robotic systems through simulation, hardware, learning pipelines, and open collaboration.
+DR4R은 Physical AI와 로봇 AI 기술을 함께 공부하고, 직접 구현하고, 실험하며, 오픈소스로 공유하는 실천형 연구 커뮤니티입니다.
 
 <br/>
 
@@ -20,11 +20,21 @@ DR4R is an open robotics AI community exploring how modern AI models can be conn
 
 ---
 
-## What We Do
+## Featured Repositories
 
-DR4R studies and builds practical systems around **Physical AI**, **robot learning**, and **embodied intelligence**.
+| Repository                                                                         | Description                                                | Focus                             |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------- | --------------------------------- |
+| [`xlerobot_sim_mujo_adjusted`](https://github.com/DR4R/xlerobot_sim_mujo_adjusted) | XLeRobot 기반 MuJoCo 시뮬레이션, 하드웨어, 소프트웨어 실험을 위한 로봇 AI 실습 프로젝트 | LeRobot · MuJoCo · Sim-to-Real    |
+| [`HellHand`](https://github.com/DR4R/HellHand)                                     | MediaPipe, OpenCV, Arduino 기반 실시간 손 추적 및 로봇 핸드 제어 프로젝트     | Vision AI · Embedded · Robot Hand |
 
-We focus on connecting four layers:
+> DR4R의 저장소들은 Physical AI, 로봇 학습, 시뮬레이션, 디지털 트윈, 실물 로봇 실험을 중심으로 정리되고 있습니다.
+
+---
+
+## 우리가 하는 일
+
+DR4R은 최신 로봇 AI 기술을 단순히 읽고 끝내는 것이 아니라,
+**논문 분석 → 코드 실행 → 시뮬레이션 실험 → 실물 로봇 적용**까지 이어가는 것을 목표로 합니다.
 
 ```text
 Research Papers
@@ -36,48 +46,31 @@ Simulation & Digital Twin
 Real Robot Deployment
 ```
 
-Our activities include:
+주요 활동은 다음과 같습니다.
 
-* Robotics AI seminars and paper reading sessions
-* LeRobot-based manipulation and policy learning experiments
-* MuJoCo / Isaac Sim / Unity-based digital twin environments
-* Diffusion Policy, ACT, VLA, imitation learning, and reinforcement learning studies
-* AI Agent and harness-coding workflows for robotics development
-* Educational robotics platforms and open-source learning materials
-
----
-
-## Research & Engineering Tracks
-
-| Track                      | Focus                                                                             |
-| -------------------------- | --------------------------------------------------------------------------------- |
-| **Physical AI**            | Applying AI models to embodied systems, robot control, and real-world interaction |
-| **Robot Learning**         | Imitation learning, reinforcement learning, Diffusion Policy, ACT, VLA            |
-| **Digital Twin**           | MuJoCo, Isaac Sim, Unity-based simulation and synthetic data pipelines            |
-| **LeRobot Platform**       | Low-cost robot arms, data collection, policy training, and deployment             |
-| **AI Agent for Robotics**  | Agentic coding, experiment automation, evaluation harnesses                       |
-| **Hardware & Embedded AI** | Robot hands, sensors, actuators, Arduino/MCU control, 3D-printed mechanisms       |
+* 로봇 AI, Physical AI 관련 논문 스터디 및 세미나
+* LeRobot 기반 매니퓰레이션 및 정책 학습 실험
+* MuJoCo, Isaac Sim, Unity 기반 디지털 트윈 환경 구축
+* Diffusion Policy, ACT, VLA, Imitation Learning, Reinforcement Learning 연구
+* AI Agent와 Harness Coding을 활용한 로봇 개발 실험
+* 교육용 로봇 플랫폼 제작 및 오픈소스 학습 자료 정리
 
 ---
 
-## Featured Projects
+## 주요 연구 및 개발 트랙
 
-| Repository                                                                         | Description                                                                                               | Main Areas                                       |
-| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| [`xlerobot_sim_mujo_adjusted`](https://github.com/DR4R/xlerobot_sim_mujo_adjusted) | XLeRobot-based simulation, hardware, software, and web-control exploration for embodied AI experiments    | LeRobot, MuJoCo, simulation, mobile manipulation |
-| [`HellHand`](https://github.com/DR4R/HellHand)                                     | Real-time biomimetic robot hand project using hand tracking, Python vision AI, and embedded motor control | MediaPipe, OpenCV, PySerial, Arduino, robot hand |
-
-More repositories will be organized around:
-
-* LeRobot digital twin examples
-* Sim-to-real experiment pipelines
-* Robot learning tutorials
-* Physical AI study materials
-* Seminar notes and workshop resources
+| Track                      | Focus                                            |
+| -------------------------- | ------------------------------------------------ |
+| **Physical AI**            | AI 모델을 실물 로봇과 임베디드 시스템에 적용하는 연구                  |
+| **Robot Learning**         | 모방학습, 강화학습, Diffusion Policy, ACT, VLA 기반 정책 학습  |
+| **Digital Twin**           | MuJoCo, Isaac Sim, Unity 기반 시뮬레이션 및 합성 데이터 파이프라인 |
+| **LeRobot Platform**       | 저비용 로봇암 기반 데이터 수집, 정책 학습, 실물 배포 실습               |
+| **AI Agent for Robotics**  | Agentic Coding, 실험 자동화, 평가 Harness 구성            |
+| **Hardware & Embedded AI** | 로봇 핸드, 센서, 액추에이터, Arduino/MCU 제어, 3D 프린팅 기반 제작   |
 
 ---
 
-## Tech Stack
+## 기술 스택
 
 ### AI / Robot Learning
 
@@ -106,39 +99,39 @@ More repositories will be organized around:
 
 ---
 
-## Community Rhythm
+## 활동 방식
 
-DR4R is operated as a practical research community.
+DR4R은 매주 정기 모임을 중심으로 스터디, 구현, 실험, 발표를 함께 진행합니다.
 
 ```text
 Weekly Study
-  → Paper review, code reading, implementation notes
+  → 논문 리뷰, 코드 분석, 구현 방향 정리
 
 Team Experiments
-  → Simulation, robot control, dataset collection, model execution
+  → 시뮬레이션, 로봇 제어, 데이터 수집, 모델 실행
 
 Monthly Sharing
-  → Technical seminars, result reviews, feedback sessions
+  → 기술 세미나, 결과 공유, 피드백 세션
 
 Open Publication
-  → GitHub repositories, guides, seminar materials, tutorials
+  → GitHub 저장소, 실습 가이드, 발표자료, 튜토리얼 공개
 ```
 
-We aim to turn each season of study into reusable open-source assets:
+각 시즌의 활동 결과는 다시 사용할 수 있는 오픈소스 자료로 정리하는 것을 지향합니다.
 
-* Setup guides
-* Simulation examples
-* Robot control demos
-* Policy learning experiments
-* Seminar decks
-* Workshop materials
-* Technical write-ups
+* 환경 구축 가이드
+* 시뮬레이션 예제
+* 로봇 제어 데모
+* 정책 학습 실험 결과
+* 세미나 발표자료
+* 워크숍 실습 자료
+* 기술 정리 문서
 
 ---
 
-## Current Mission
+## 현재 목표
 
-We are building an open learning and experimentation pipeline for Physical AI:
+DR4R은 Physical AI를 학습하고 실험할 수 있는 공개형 파이프라인을 만들어가고 있습니다.
 
 ```mermaid
 flowchart LR
@@ -150,46 +143,46 @@ flowchart LR
     F --> G[Open Source Materials]
 ```
 
-Our near-term goals:
+가까운 목표는 다음과 같습니다.
 
-* Build LeRobot-based educational robot environments
-* Create MuJoCo / Isaac Sim digital twin examples
-* Collect robot state, image, and action datasets
-* Train and evaluate robot policies
-* Compare simulation behavior with real robot behavior
-* Share reproducible examples through GitHub and seminars
-
----
-
-## Who We Are
-
-DR4R is a community of:
-
-* AI engineers
-* Robotics developers
-* Embedded / firmware engineers
-* Simulation developers
-* Hardware makers
-* Researchers and students
-* Open-source contributors
-
-We welcome people who want to learn, build, test, and share practical robotics AI systems.
+* LeRobot 기반 교육용 로봇 실습 환경 구축
+* MuJoCo / Isaac Sim 기반 디지털 트윈 예제 구성
+* 로봇 상태, 이미지, 행동 데이터 수집 파이프라인 구현
+* 로봇 정책 모델 학습 및 평가
+* 시뮬레이션과 실물 로봇 간 동작 차이 분석
+* 실습 결과를 GitHub, 세미나, 문서 형태로 공개
 
 ---
 
-## How to Contribute
+## 함께하는 사람들
 
-You can contribute by:
+DR4R에는 다양한 배경의 사람들이 함께하고 있습니다.
 
-* Opening issues for bugs, questions, or experiment ideas
-* Improving documentation and setup guides
-* Sharing simulation environments or robot control examples
-* Reviewing papers and summarizing implementation insights
-* Testing robot learning pipelines
-* Publishing reproducible experiment results
-* Joining seminars and sharing feedback
+* AI 개발자
+* 로봇 개발자
+* 임베디드 / 펌웨어 개발자
+* 시뮬레이션 개발자
+* 하드웨어 메이커
+* 연구자 및 학생
+* 오픈소스 기여자
 
-Recommended contribution flow:
+관심 있는 주제를 함께 공부하고, 직접 만들어보고, 결과를 공유하는 것을 중요하게 생각합니다.
+
+---
+
+## 기여 방법
+
+DR4R의 프로젝트에는 여러 방식으로 참여할 수 있습니다.
+
+* 버그, 질문, 실험 아이디어를 Issue로 남기기
+* 문서와 환경 구축 가이드 개선하기
+* 시뮬레이션 환경 또는 로봇 제어 예제 공유하기
+* 논문을 리뷰하고 구현 관점의 인사이트 정리하기
+* 로봇 학습 파이프라인을 테스트하고 결과 공유하기
+* 재현 가능한 실험 결과를 정리해 Pull Request 보내기
+* 세미나에 참여하고 피드백 나누기
+
+추천하는 기여 흐름은 다음과 같습니다.
 
 ```text
 Issue → Discussion → Experiment → Pull Request → Documentation → Seminar Sharing
@@ -207,7 +200,7 @@ Issue → Discussion → Experiment → Pull Request → Documentation → Semin
 
 <div align="center">
 
-### Building practical Physical AI through open robotics, simulation, and community learning.
+### 오픈 로보틱스, 시뮬레이션, 커뮤니티 학습을 통해 실전형 Physical AI를 만들어갑니다.
 
 **DR4R · Robotics for the real world**
 
