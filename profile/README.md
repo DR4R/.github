@@ -193,7 +193,7 @@ Issue → Discussion → Experiment → Pull Request → Documentation → Semin
 ## Channels
 
 * GitHub: [DR4R Organization](https://github.com/DR4R)
-* Community Cafe: [DR4R / Linux Kernel Cafe](https://cafe.naver.com/linuxkernel26)
+* Community Cafe: [DR4R / Physical AI & Linux Kernel Cafe](https://cafe.naver.com/linuxkernel26)
 * YouTube: [DR4R LAB](https://www.youtube.com/@DR4R_LAB)
 
 ---
